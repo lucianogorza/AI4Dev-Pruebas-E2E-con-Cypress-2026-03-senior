@@ -1,0 +1,23 @@
+[
+  {
+    "candidateId": 1,
+    "applicationId": 101,
+    "fullName": "Alice García",
+    "currentInterviewStep": "CV Review",
+    "averageScore": 3
+  },
+  {
+    "candidateId": 2,
+    "applicationId": 102,
+    "fullName": "Bob Martínez",
+    "currentInterviewStep": "Technical Interview",
+    "averageScore": 4
+  },
+  {
+    "candidateId": 3,
+    "applicationId": 103,
+    "fullName": "Carol López",
+    "currentInterviewStep": "Phone Screen",
+    "averageScore": 2
+  }
+]

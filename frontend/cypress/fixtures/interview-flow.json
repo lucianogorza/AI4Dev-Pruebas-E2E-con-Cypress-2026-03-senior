@@ -1,0 +1,12 @@
+{
+  "interviewFlow": {
+    "positionName": "Senior Frontend Developer",
+    "interviewFlow": {
+      "interviewSteps": [
+        { "id": 1, "name": "CV Review" },
+        { "id": 2, "name": "Phone Screen" },
+        { "id": 3, "name": "Technical Interview" }
+      ]
+    }
+  }
+}
